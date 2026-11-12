@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRIAD AI</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="logo" id="logo" aria-hidden="true"></div>
+    <div class="brand"><h1>TRIAD AI</h1><p>Research Intelligence Workspace</p></div>
+    <span class="status" id="status" role="status">Workspace ready</span>
+  </header>
+  <nav class="side" id="nav" aria-label="Main">
+    <a href="#home" data-view="home"><i data-ico="home"></i><span>Home</span></a>
+    <a href="#research" data-view="research"><i data-ico="flask"></i><span>Research</span></a>
+    <a href="#debates" data-view="debates"><i data-ico="chat"></i><span>Debates</span></a>
+    <a href="#reports" data-view="reports"><i data-ico="copy"></i><span>Reports</span></a>
+    <a href="#settings" data-view="settings"><i data-ico="gear"></i><span>Settings</span></a>
+  </nav>
+  <main id="main"></main>
+</div>
+<input type="file" id="picker" multiple hidden
+  accept=".pdf,.docx,.pptx,.txt,.md,.csv,.tsv,.json,.log,.yaml,.yml,.xml,.html,.png,.jpg,.jpeg,.gif,.webp,.py,.js,.sql,.rst,.tex,.ini,.toml">
+<script src="/static/app.js"></script>
+</body>
+</html>
