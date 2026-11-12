@@ -1,0 +1,8 @@
+.env
+triad.db
+uploads/
+__pycache__/
+.pytest_cache/
+*.log
+live_run_*.json
+report.json
