@@ -7,6 +7,8 @@ Two ways to use ChatGPT, Gemini and Claude together:
   would really work and plans it if so. Built for the AI-SCADA project (`triad/profiles/ai_scada.md`).
 * **`panel`** - the original three-way debate: independent proposals, cross-examination, scoring, ratification.
 
+<img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/58e17ee3f0b63732ab9feb02069dbad16c84ff58/metro/routes/network.svg" width="100%" alt="" />
+
 ## Quick start
 
 ```bash
